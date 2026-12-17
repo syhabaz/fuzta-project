@@ -1,0 +1,11 @@
+# Contoh konfigurasi lokal. Jangan isi kredensial asli di GitHub.
+# Untuk Streamlit Community Cloud, masukkan nilai ini melalui App > Settings > Secrets.
+
+DB_HOST=db.pizzafuzta.biz.id
+DB_PORT=5432
+DB_NAME=pizza_fruzta
+DB_USER=fuzta_write
+DB_PASSWORD=6ya/njH8Xs1JuDX+QkUe177V
+DB_SSLMODE=require
+
+DB_SCHEMA=mart
