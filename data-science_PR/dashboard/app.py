@@ -9,7 +9,14 @@ from pathlib import Path
 import plotly.express as px
 import plotly.graph_objects as go
 import textwrap
+import sys
+from pathlib import Path
 
+# Arahkan ke folder parent (sesuaikan jika folder 'config' ada di level yang lebih atas)
+ROOT_DIR = Path(__file__).resolve().parents[1]  # naik 1 level ke data-science_PR/
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+    
 from config.database import engine
 from clustering_service import load_staging, build_clustering
 
